@@ -1,2 +1,4 @@
+UI/UI_GenericButton_Original < UI/UI_GenericButton
+UI/UI_GenericButton
 UI/UI_PauseMenu_Original < UI/UI_PauseMenu
 UI/UI_PauseMenu
