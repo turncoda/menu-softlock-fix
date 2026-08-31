@@ -2,6 +2,8 @@
 
 Patches the game to prevent menu softlocks.
 
+Get the mod on Nexus: <https://www.nexusmods.com/pseudoregalia/mods/120>
+
 ### Building
 
 Prerequisites:
